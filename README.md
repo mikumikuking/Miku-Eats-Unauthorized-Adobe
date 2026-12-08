@@ -1,20 +1,17 @@
-# 程序联网开关
+# Miku Eats Unauthorized Adobe
 
-程序联网开关是一个 Windows 桌面小工具。选中本机的 `.exe` 或指向它的桌面快捷方式，点一次「阻止出站」，即可为该程序添加 IPv4 和 IPv6 出站阻止规则。需要恢复时，可以在同一个窗口撤销。
+Miku Eats Unauthorized Adobe（原「程序联网开关」）是一款 Windows 桌面工具。选中本机的 `.exe` 或指向它的桌面快捷方式，点一次「阻止出站」，即可为该程序添加 IPv4 和 IPv6 出站阻止规则。需要恢复时，可以在同一个窗口撤销。
 
 工具使用 Windows 筛选平台（WFP），依赖正在运行的基本筛选引擎（BFE），无需启用 Windows Defender 防火墙服务。 [Windows 筛选平台文档](https://learn.microsoft.com/en-us/windows/win32/fwp/windows-filtering-platform-start-page)
 
 ## 下载与运行
 
-- 初音图标版 `v1.2.0-preview.2` 带有「保留本机回环通信」选项。 [下载兼容性预览版](https://github.com/mikumikuking/program-network-switch/releases/tag/v1.2.0-preview.2)
-- `v1.1.0` 保留原有的出站阻止功能。 [下载正式版](https://github.com/mikumikuking/program-network-switch/releases/latest)
-
-在发布页的 **Assets** 中下载 `ProgramNetworkSwitch.exe`，双击运行并按 Windows 提示确认管理员权限。工具无需安装。
+在最新正式版的 **Assets** 中下载 `MikuEatsUnauthorizedAdobe.exe`。双击运行并按 Windows 提示确认管理员权限。工具无需安装。 [下载正式版](https://github.com/mikumikuking/program-network-switch/releases/latest)
 
 ## 阻止或恢复联网
 
 1. 点击「浏览…」，选择要管理的程序，核对窗口中显示的实际 `.exe` 路径。
-2. 如果使用兼容性预览版，可先勾选「保留本机回环通信（localhost）」，再点击「阻止出站」。若该程序已有规则，点「更新规则」应用改动。勾选后，规则拦截该程序直接连到本机以外的地址，并保留本机回环通信。
+2. 如需保留本机通信，先勾选「保留本机回环通信（localhost）」，再点击「阻止出站」。若该程序已有规则，点「更新规则」应用改动。勾选后，规则拦截该程序直接连到本机以外的地址，并保留本机回环通信。
 3. 规则添加成功后会出现在「本工具的规则」列表中。退出并重新启动该程序即可验证效果。
 4. 要恢复联网，在列表中选中该程序，点击「撤销阻止」。这会移除本工具为该程序添加的出站规则。
 
@@ -30,7 +27,7 @@
 
 ## 已知兼容性问题
 
-After Effects 2025（25.0）在拦截全部出站连接时可能出现启动未响应。已在一台运行 `25.0.0.53` 的 Windows 电脑上验证，使用兼容性预览版勾选「保留本机回环通信」后，AE 可以正常启动。
+After Effects 2025（25.0）在拦截全部出站连接时可能出现启动未响应。兼容性预览版已在多台电脑上通过实际使用验证，`v1.2.0` 正式版沿用相同的规则逻辑。对于 `AfterFX.exe`，可以勾选「保留本机回环通信」来保留 localhost 上的连接。
 
 如果仍遇到未响应，在工具中选中 `AfterFX.exe`，点击「撤销阻止」，再完全退出并重新打开 AE。
 
@@ -41,4 +38,3 @@ After Effects 2025（25.0）在拦截全部出站连接时可能出现启动未�
 ## 署名
 
 工具由 **OpenAI Codex** 编写。
-
