@@ -37,4 +37,4 @@ After Effects 2025（25.0）在拦截全部出站连接时可能出现启动未�
 
 ## 署名
 
-工具由 **OpenAI Codex** 编写。
+工具由 OpenAI Codex 编写。 [查看 Codex 的 GitHub 主页](https://github.com/codex)
