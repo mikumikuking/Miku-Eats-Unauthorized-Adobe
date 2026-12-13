@@ -6,7 +6,7 @@ Miku Eats Unauthorized Adobe（原「程序联网开关」）是一款 Windows �
 
 ## 下载与运行
 
-在最新正式版的 **Assets** 中下载 `MikuEatsUnauthorizedAdobe.exe`。双击运行并按 Windows 提示确认管理员权限。工具无需安装。 [下载正式版](https://github.com/mikumikuking/program-network-switch/releases/latest)
+在最新正式版的 **Assets** 中下载 `MikuEatsUnauthorizedAdobe.exe`。双击运行并按 Windows 提示确认管理员权限。工具无需安装。 [下载正式版](https://github.com/mikumikuking/Miku-Eats-Unauthorized-Adobe/releases/latest)
 
 ## 阻止或恢复联网
 
